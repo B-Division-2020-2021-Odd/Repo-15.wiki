@@ -14,7 +14,11 @@ process
 
 
 ## function tree
-![Uploading IMG-20210126-WA0014.jpg…]()
+![image](https://user-images.githubusercontent.com/77372229/106361432-e1f7bc80-6343-11eb-8752-af24bcff172e.png)
+
+## functional clustering
+
+
 
 
 
