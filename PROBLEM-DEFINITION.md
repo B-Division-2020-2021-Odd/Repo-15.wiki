@@ -8,7 +8,7 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 1|Should the machine be automatic or manual? |the machine should be semi automatic |Objective|
 2|Machine should be fixed or portable? |the machine should be portable | objective|
 3|What should be the maximum weight of Machine ? |less than 2kg|constraints|
-4|what should be the size of machine ? |2ft * 2ft * 1ft|constraints|
+4|what should be the size of machine ? |1.5ft * 1.5ft * 1ft|constraints|
 5|What should be the size of funnel opening ? | 0.2cm |constraints|
 6|Should the machine be user friendly ? | yes |objective|
 7|What should be the capacity of Rangoli funnel ? | 100gm |constraints|
@@ -40,11 +40,10 @@ Design a semi automatic Rangoli making machine ,which should be accurate ,portab
 ## 1.4 Identify constraints
 |sl.no |constraints |
 |-----|-------------|
-1 | machineshould be less weighted |
-2 | dimension should be 2ft * 2ft * 1ft |
-3 | 500gm of Rangoli  used |
-4 | 0.2 cm should be the size of funnel opening |
-5|  cost of machine should be within 5000rs  |
+1 | machine should be less weighted |
+2 | dimension should be 1.5ft * 1.5ft * 1.5ft |
+3 | 0.2 cm should be the size of funnel opening |
+4|  cost of machine should be within 5000rs  |
 
 ### problem definition version 1.2
 
@@ -56,9 +55,8 @@ should be less weighted ,with the minimum cost of 5000rs.
 |sl.no| function|
 |-----|---------|
 1|detect the level of Rangoli |
-2|accuracy of Rangoli|
-3|pattern of Rangoli |
-4|indicate that process has been completed to the user|
+2|pattern of Rangoli |
+3|indicate that process has been completed to the user|
 
 ### Problem definition version 1.3 :-
 
