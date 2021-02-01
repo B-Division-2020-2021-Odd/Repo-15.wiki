@@ -4,7 +4,6 @@
 * Switch on/off
 * detect the level of Rangoli
 * Dispense the Rangoli
-* Hold the Rangoli
 * Refill the Rangoli
 * display the amount of Rangoli left over
 * Indication after completion of process
