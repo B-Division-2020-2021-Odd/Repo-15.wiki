@@ -15,6 +15,7 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 8|What should be the pattern of Rangoli ? | free hand | function |
 9|What should be the time limit of each Rangoli ? | 15minutes |constraints|
 10|What should be the cost of machine? |less than Rs 5000|constraint|
+11|how to show rangoli left
 
 ## 1.2 Basic Survey and requirements
 |sl.no |Observation and from survey |Requirements|
