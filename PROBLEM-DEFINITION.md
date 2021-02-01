@@ -60,6 +60,7 @@ should be less weighted ,with the minimum cost of 5000rs.
 1|detect the level of Rangoli |
 2|pattern of Rangoli |
 3|indicate that process has been completed to the user|
+4|switch on\off button|
 
 ### Problem definition version 1.3 :-
 
