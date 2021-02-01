@@ -19,6 +19,8 @@ process
 ## functional clustering
 ![image](https://user-images.githubusercontent.com/77372229/106361679-35b6d580-6345-11eb-9b19-aabb7ee996c7.png)
 
+## morhological chart
+![Screenshot (3)](https://user-images.githubusercontent.com/77371263/106423853-3bb4cf80-6487-11eb-9b1f-f1b1f4a12620.png)
 
 
 
