@@ -2,15 +2,12 @@
 
 ### Established Function
 * Switch on/off
-* Sense the rangoli
-* Hold the rangoli
-* Dispense the rangoli
-* Rangoli bot traces the rangoli
-* Hold the rangoli
-* Refill the rangoli
-* disply the amount of rangoli left over
-* Indication after completion of 
-process
+* detect the level of Rangoli
+* Dispense the Rangoli
+* Hold the Rangoli
+* Refill the Rangoli
+* display the amount of Rangoli left over
+* Indication after completion of process
 
 
 ## function tree
@@ -24,8 +21,8 @@ process
 
 ### Subsystem Identified
 
-* Handel the bottel
-* handel the rangoli
+* Handle the bottle
+* handle the Rangoli
 * Indicator
 
 
