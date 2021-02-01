@@ -12,11 +12,11 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 5|What should be the size of funnel opening ? | 0.2cm |constraints|
 6|Should the machine be user friendly ? | yes |objective|
 7|What should be the capacity of Rangoli funnel ? | 100gm |constraints|
-8|What should be the pattern of Rangoli ? | free hand | function |
+8|What should be the pattern of Rangoli ? | circle | function |
 9|What should be the time limit of each Rangoli ? | 15minutes |constraints|
 10|What should be the cost of machine? |less than Rs 5000|constraint|
-11|how to show rangoli left
-
+11|how to show Rangoli left over ?|detect the level of Rangoli |function|
+12|
 ## 1.2 Basic Survey and requirements
 |sl.no |Observation and from survey |Requirements|
 |-----|----------------------------|------------|
