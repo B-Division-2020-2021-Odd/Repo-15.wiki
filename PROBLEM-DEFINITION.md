@@ -60,13 +60,13 @@ should be less weighted ,with the minimum cost of 5000.
 
 |sl.no| function|
 |-----|---------|
-1|pattern of Rangoli |
-2|detect the level of Rangoli |
-3|hold the rangoli
-4|dispense the Rangoli|
-5|accepting the commands|
-6|switch on\off|
-7|indicate that process has been completed to the user|
+1|Pattern of Rangoli |
+2|Detect the level of Rangoli |
+3|Hold the rangoli
+4|Dispense the Rangoli|
+5|Accepting the commands|
+6|Switch on\off|
+7|Indicate that process has been completed to the user|
 
 ### Problem definition version 1.3 :-
 
