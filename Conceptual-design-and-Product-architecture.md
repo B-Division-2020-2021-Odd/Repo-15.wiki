@@ -2,11 +2,13 @@
 
 ### Established Function
 * drawing pattern
-* hold the rangoli
 * detect the level of Rangoli
+* hold the Rangoli
 * Dispense the Rangoli
-* Indication after completion of process
+* accepting the commands
 * Switch on/off
+* Indication after completion of process
+
 
 
 ## function tree
