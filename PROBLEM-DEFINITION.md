@@ -19,6 +19,8 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 12|do it have to show the indication of process of completion?|yes |function|
 13|does need to dispense the Rangoli?| yes | function|
 14|does it need of switch on\off button |yes |function|
+15|does it need to hold the Rangoli| yes| function|
+16| accept the commands| yes| function|
 
 ## 1.2 Basic Survey and requirements
 |sl.no |Observation and from survey |Requirements|
