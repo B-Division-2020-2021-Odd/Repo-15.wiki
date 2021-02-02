@@ -1,4 +1,4 @@
-1. * 1. # # NEED STATEMENT 
+1. # # NEED STATEMENT 
 
 Rangoli is an art form, originating in the Indian subcontinent, in which patterns are created on the floor or the ground using materials such as coloured rice, coloured sand, quartz powder, flower petals, and coloured rocks. It is usually made during Diwali or Tihar, Onam, Pongal, Sankranti and other Hindu festivals in the Indian subcontinent, so to reduce time and effort there is need of Rangoli bot 
 
