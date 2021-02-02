@@ -1,4 +1,4 @@
-# # NEED STATEMENT 
+1. * 1. # # NEED STATEMENT 
 
 Rangoli is an art form, originating in the Indian subcontinent, in which patterns are created on the floor or the ground using materials such as coloured rice, coloured sand, quartz powder, flower petals, and coloured rocks. It is usually made during Diwali or Tihar, Onam, Pongal, Sankranti and other Hindu festivals in the Indian subcontinent, so to reduce time and effort there is need of Rangoli bot 
 
@@ -60,12 +60,13 @@ should be less weighted ,with the minimum cost of 5000rs.
 
 |sl.no| function|
 |-----|---------|
-2|detect the level of Rangoli |
 1|pattern of Rangoli |
-3|indicate that process has been completed to the user|
+2|detect the level of Rangoli |
+3|hold the rangoli
 4|dispense the Rangoli|
-5|
-6|switch on\off button|
+5|accepting the commands|
+6|switch on\off|
+7|indicate that process has been completed to the user|
 
 ### Problem definition version 1.3 :-
 
