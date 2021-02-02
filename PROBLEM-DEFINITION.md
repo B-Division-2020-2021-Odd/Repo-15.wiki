@@ -25,9 +25,9 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 ## 1.2 Basic Survey and requirements
 |sl.no |Observation and from survey |Requirements|
 |-----|----------------------------|------------|
-1|Weight of machine | it should be easy to carry|
-2|Number of patterns of design | one |
-3|Cost| build in minimum cost |
+1|Weight of machine | It should be easy to carry|
+2|Number of patterns of design | One |
+3|Cost| Build in minimum cost |
 4|Materials to be used | Materials used to build, must be non toxic and light weight |
 
 ## 1.3 Identifying Client's Objectives
