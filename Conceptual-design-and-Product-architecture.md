@@ -1,12 +1,11 @@
 # conceptual design and product architecture
 
 ### Established Function
-* Switch on/off
+* drawing pattern
 * detect the level of Rangoli
 * Dispense the Rangoli
-* Refill the Rangoli
-* display the amount of Rangoli left over
 * Indication after completion of process
+* Switch on/off
 
 
 ## function tree
