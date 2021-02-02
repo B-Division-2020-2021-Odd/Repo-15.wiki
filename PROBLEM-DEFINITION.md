@@ -15,12 +15,12 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 8|What should be the pattern of Rangoli ? | circle | function |
 9|What should be the time limit of each Rangoli ? | 15minutes |constraints|
 10|What should be the cost of machine? |less than Rs 5000|constraint|
-11|does it need to show Rangoli left over ?|yes |function |
-12|do it have to show the indication of process of completion?|yes |function|
+11|does it need to detect the level of rangoli ?|yes |function |
+12|does it need to hold the Rangoli| yes| function|
 13|does need to dispense the Rangoli?| yes | function|
-14|does it need of switch on\off button |yes |function|
-15|does it need to hold the Rangoli| yes| function|
-16| accept the commands| yes| function|
+14| accept the commands| yes| function|
+15||does it need of switch on\off button |yes |function|
+16|do it have to show the indication of process of completion?|yes |function|
 
 ## 1.2 Basic Survey and requirements
 |sl.no |Observation and from survey |Requirements|
