@@ -8,7 +8,7 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 1|Should the machine be automatic or manual? |the machine should be semi automatic |Objective|
 2|Machine should be fixed or portable? |the machine should be portable | Objective|
 3|What should be the maximum weight of Machine ? |less than 2kg|Constraints|
-4|what should be the size of machine ? |1.5ft * 1.5ft * 1ft|Constraints|
+4|What should be the size of machine ? |1.5ft * 1.5ft * 1ft|Constraints|
 5|What should be the size of funnel opening ? | 0.2cm |Constraints|
 6|Should the machine be user friendly ? | yes |Objective|
 7|What should be the capacity of Rangoli funnel ? | 100gm |Constraints|
