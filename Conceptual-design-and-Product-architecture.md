@@ -2,6 +2,7 @@
 
 ### Established Function
 * drawing pattern
+* hold the rangoli
 * detect the level of Rangoli
 * Dispense the Rangoli
 * Indication after completion of process
