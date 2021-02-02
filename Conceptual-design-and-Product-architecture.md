@@ -11,9 +11,15 @@
 
 
 
-## function tree
+## Function tree
+![](https://user-images.githubusercontent.com/77372229/106624070-482a4c80-659b-11eb-84a8-feb27ef9ba80.png)
 
-## functional clustering
+
+
+## Functional clustering
+
+<img width="1439" alt="Screenshot 2021-02-02 at 9 13 08 PM" src="https://user-images.githubusercontent.com/77372229/106624310-87f13400-659b-11eb-8e1a-7a30b7a9a95f.png">
+
 
 
 ## morphological chart
