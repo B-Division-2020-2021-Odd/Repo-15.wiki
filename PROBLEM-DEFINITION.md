@@ -5,22 +5,22 @@ Rangoli is an art form, originating in the Indian subcontinent, in which pattern
 ## 1.1 Question and answers
 |sl.no |Question such as |Answer |Objective/function/Constraint|
 |-----|----------|------|-----------------------------|
-1|Should the machine be automatic or manual? |the machine should be semi automatic |Objective|
-2|Machine should be fixed or portable? |the machine should be portable | Objective|
-3|What should be the maximum weight of Machine ? |less than 2kg|Constraints|
+1|Should the machine be automatic or manual? |The machine should be semi automatic |Objective|
+2|Machine should be fixed or portable? |The machine should be portable | Objective|
+3|What should be the maximum weight of Machine ? |Less than 2kg|Constraints|
 4|What should be the size of machine ? |1.5ft * 1.5ft * 1ft|Constraints|
 5|What should be the size of funnel opening ? | 0.2cm |Constraints|
-6|Should the machine be user friendly ? | yes |Objective|
+6|Should the machine be user friendly ? | Yes |Objective|
 7|What should be the capacity of Rangoli funnel ? | 100gm |Constraints|
-8|What should be the pattern of Rangoli ? | circle | Function |
+8|What should be the pattern of Rangoli ? | Circle | Function |
 9|What should be the time limit of each Rangoli ? | 15minutes |Constraints|
-10|What should be the cost of machine? |less than Rs 5000|Constraint|
-11|Does it need to detect the level of rangoli ?|yes |Function |
-12|Does it need to hold the Rangoli| yes| Function|
-13|Does need to dispense the Rangoli?| yes | Function|
-14|Accept the commands| yes| Function|
-15|Does it need of switch on\off button |yes |Function|
-16|Do it have to show the indication of process of completion?|yes |Function|
+10|What should be the cost of machine? |Less than Rs 5000|Constraint|
+11|Does it need to detect the level of Rangoli ?|Yes |Function |
+12|Does it need to hold the Rangoli| Yes| Function|
+13|Does need to dispense the Rangoli?| Yes | Function|
+14|Accept the commands| Yes| Function|
+15|Does it need of switch on\off button |Yes |Function|
+16|Do it have to show the indication of process of completion?|Yes |Function|
 
 ## 1.2 Basic Survey and requirements
 |sl.no |Observation and from survey |Requirements|
