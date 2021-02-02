@@ -62,7 +62,8 @@ should be less weighted ,with the minimum cost of 5000rs.
 2|pattern of Rangoli |
 3|indicate that process has been completed to the user|
 4|dispense the Rangoli|
-5|switch on\off button|
+5|
+6|switch on\off button|
 
 ### Problem definition version 1.3 :-
 
