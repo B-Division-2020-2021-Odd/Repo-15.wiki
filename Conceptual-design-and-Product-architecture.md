@@ -23,7 +23,7 @@
 ### Subsystem Identified
 
 * Handle the bottle
-* handle the Rangoli
+* Handle the Rangoli
 * Indicator
 
 
