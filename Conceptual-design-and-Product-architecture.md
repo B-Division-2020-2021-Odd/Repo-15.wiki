@@ -1,11 +1,11 @@
 # conceptual design and product architecture
 
 ### Established Function
-* drawing pattern
-* detect the level of Rangoli
-* hold the Rangoli
+* Drawing pattern
+* Detect the level of Rangoli
+* Hold the Rangoli
 * Dispense the Rangoli
-* accepting the commands
+* Accepting the commands
 * Switch on/off
 * Indication after completion of process
 
