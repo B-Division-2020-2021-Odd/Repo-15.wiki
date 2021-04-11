@@ -32,4 +32,21 @@
 ![]( ![Screenshot (81)](https://user-images.githubusercontent.com/77372229/114280076-4fffe480-9a55-11eb-89fb-d35c880886a4.png))
 
 
+# SPRINT 
+
+## CIRCUIT DIAGRAM
+![sprint 3](https://user-images.githubusercontent.com/77372229/114293206-e06c1280-9ab1-11eb-96ac-92f99db66903.png)
+
+
+
+
+##  PROGRAM
+![sprint 3 Screenshot (89)](https://user-images.githubusercontent.com/77372229/114293182-bfa3bd00-9ab1-11eb-8a61-0e1f3f9640b0.png)
+
+
+##  FINAL IMAGE OF THE MODULE 
+![Screenshot (83)](https://user-images.githubusercontent.com/77372229/114293223-01346800-9ab2-11eb-982b-071e0e43307a.png)
+
+
+
 
